@@ -1,0 +1,21 @@
+{
+  "flow": {
+    "route": "/signup",
+    "description": "First-time visitors create a Ledgerly account on a single signup page (components/signup/SignupForm.tsx, rendered by app/signup/page.tsx). Many give up before finishing; many use phones (390x844)."
+  },
+  "goal": "More first-time users finish signup and reach /welcome.",
+  "allowlist": ["app/signup/**", "components/signup/**"],
+  "context": ["lib/validation.ts", "app/api/signup/route.ts", "app/globals.css"],
+  "gates": {
+    "typecheck": "npm run --silent typecheck",
+    "test": "npm test --silent",
+    "build": "npm run --silent build"
+  },
+  "serve": {
+    "command": "node_modules/.bin/next start -p 3000 -H 0.0.0.0",
+    "port": 3000,
+    "healthPath": "/signup",
+    "healthText": "<form",
+    "env": { "DEMO_MODE": "1", "DEMO_DB_PATH": "/tmp/ledgerly.db" }
+  }
+}

@@ -1,0 +1,20 @@
+.page { max-width: 520px; margin: 0 auto; padding: 24px 20px 120px; }
+.progress { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.title { font-size: 28px; margin: 0 0 16px; }
+.form { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 16px; }
+.field label { font-size: 15px; font-weight: 600; }
+.optional { font-weight: 400; color: var(--muted); }
+.hint { font-size: 13px; color: var(--muted); }
+.field input, .field select { font-size: 16px; padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.field input[aria-invalid="true"] { border-color: var(--danger); }
+.fieldError { font-size: 13px; color: var(--danger); }
+.rules { list-style: none; padding: 0; margin: 4px 0 0; font-size: 13px; }
+.ruleOk { color: var(--ok); }
+.ruleTodo { color: var(--muted); }
+.actions { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.actions .primary { width: 100%; }
+.linkButton { background: none; border: none; color: var(--brand); font-size: 15px; cursor: pointer; padding: 8px; }
+@media (max-width: 600px) {
+  .actions { position: sticky; bottom: 0; background: var(--surface); padding: 12px 0; border-top: 1px solid var(--line); }
+}
